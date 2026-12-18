@@ -1,4 +1,4 @@
-FROM node:26.12.1-alpine AS server_dist
+FROM node:26.15.1-alpine AS server_dist
 
 WORKDIR /server_dist
 
@@ -18,7 +18,7 @@ COPY ../webpack.config.js ./webpack.config.js
 RUN npm run generate
 RUN npm run build
 
-FROM node:26.12.1-alpine
+FROM node:26.15.1-alpine
 
 EXPOSE 3010
 
